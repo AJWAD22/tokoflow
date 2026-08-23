@@ -1,0 +1,30 @@
+# Local credentials and environment
+**/.env
+**/.env.*
+!**/.env.example
+**/auth.json
+
+# Dependencies and generated output
+backend/vendor/
+backend/node_modules/
+mobile/.dart_tool/
+mobile/.pub/
+mobile/build/
+mobile/coverage/
+mobile/android/local.properties
+*.apk
+
+# Private signing material
+**/key.properties
+**/*.keystore
+**/*.jks
+**/*.p12
+**/*.pem
+
+# Editor and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
